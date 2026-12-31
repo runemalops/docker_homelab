@@ -1,5 +1,3 @@
-version: '3.8'
-
 # Media stack - Jellyfin, Navidrome
 
 services:

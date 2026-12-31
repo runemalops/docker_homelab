@@ -1,5 +1,3 @@
-version: '3.8'
-
 # Database services - PostgreSQL, Redis, MariaDB
 
 services:

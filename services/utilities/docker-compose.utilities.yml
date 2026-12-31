@@ -1,5 +1,3 @@
-version: '3.8'
-
 # Utility services - Gitea, Vaultwarden, Uptime Kuma
 
 services:
